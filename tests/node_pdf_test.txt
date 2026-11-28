@@ -1,0 +1,45 @@
+=== screen after boot ===
+A>ECHO OFF                                                                      
+                                                                                
+MS-DOS Version  2.00                                                            
+MS-DOS 2.00 running inside a PDF file                                           
+Type DIR to list drive A:, or DIR B: for the source                             
+code of the system you are running.                                             
+                                                                                
+A>_                                                                             
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+BOOTED: true
+speed field: Speed: 214743 kIPS  (221M instrs)
+=== screen after dir ===
+code of the system you are running.                                             
+A>dir                                                                           
+ Volume in drive A has no label                                                 
+ Directory of  A:\                                                              
+COMMAND  COM    15480   0-01-80  12:56a                                         
+CONFIG   SYS       22   0-01-80  12:56a                                         
+AUTOEXEC BAT      159   0-01-80  12:56a                                         
+EDLIN    COM     4389   0-01-80  12:56a                                         
+DEBUG    COM    11764   0-01-80  12:56a                                         
+MORE     COM     4364   0-01-80  12:56a                                         
+SORT     EXE     1216   0-01-80  12:56a                                         
+FIND     EXE     5796   0-01-80  12:56a                                         
+CHKDSK   COM     6330   0-01-80  12:56a                                         
+DISKCOPY COM     1419   0-01-80  12:56a                                         
+RECOVER  COM     2277   0-01-80  12:56a                                         
+PRINT    COM     3808   0-01-80  12:56a                                         
+FC       EXE     2553   0-01-80  12:56a                                         
+EXE2BIN  EXE     1649   0-01-80  12:56a                                         
+SYS      COM      850   0-01-80  12:56a                                         
+       15 File(s)    269312 bytes free                                          
+A>_                                                                             
+PDF-TEST-PASS

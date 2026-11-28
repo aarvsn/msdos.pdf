@@ -1,0 +1,338 @@
+=== after boot (cursor row=13 col=2) ===
+                                                                                |
+MS-DOS version 2.00                                                             |
+Copyright 1981,82,83 Microsoft Corp.                                            |
+                                                                                |
+Command v. 2.02                                                                 |
+                                                                                |
+A>ECHO OFF                                                                      |
+                                                                                |
+MS-DOS Version  2.00                                                            |
+MS-DOS 2.00 running inside a PDF file                                           |
+Type DIR to list drive A:, or DIR B: for the source                             |
+code of the system you are running.                                             |
+                                                                                |
+A>                                                                              |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+=== after DIR (cursor row=24 col=2) ===
+code of the system you are running.                                             |
+                                                                                |
+A>dir                                                                           |
+                                                                                |
+ Volume in drive A has no label                                                 |
+ Directory of  A:\                                                              |
+                                                                                |
+COMMAND  COM    15480   0-01-80  12:56a                                         |
+CONFIG   SYS       22   0-01-80  12:56a                                         |
+AUTOEXEC BAT      159   0-01-80  12:56a                                         |
+EDLIN    COM     4389   0-01-80  12:56a                                         |
+DEBUG    COM    11764   0-01-80  12:56a                                         |
+MORE     COM     4364   0-01-80  12:56a                                         |
+SORT     EXE     1216   0-01-80  12:56a                                         |
+FIND     EXE     5796   0-01-80  12:56a                                         |
+CHKDSK   COM     6330   0-01-80  12:56a                                         |
+DISKCOPY COM     1419   0-01-80  12:56a                                         |
+RECOVER  COM     2277   0-01-80  12:56a                                         |
+PRINT    COM     3808   0-01-80  12:56a                                         |
+FC       EXE     2553   0-01-80  12:56a                                         |
+EXE2BIN  EXE     1649   0-01-80  12:56a                                         |
+SYS      COM      850   0-01-80  12:56a                                         |
+       15 File(s)    269312 bytes free                                          |
+                                                                                |
+A>                                                                              |
+=== after VER (cursor row=24 col=2) ===
+ Volume in drive A has no label                                                 |
+ Directory of  A:\                                                              |
+                                                                                |
+COMMAND  COM    15480   0-01-80  12:56a                                         |
+CONFIG   SYS       22   0-01-80  12:56a                                         |
+AUTOEXEC BAT      159   0-01-80  12:56a                                         |
+EDLIN    COM     4389   0-01-80  12:56a                                         |
+DEBUG    COM    11764   0-01-80  12:56a                                         |
+MORE     COM     4364   0-01-80  12:56a                                         |
+SORT     EXE     1216   0-01-80  12:56a                                         |
+FIND     EXE     5796   0-01-80  12:56a                                         |
+CHKDSK   COM     6330   0-01-80  12:56a                                         |
+DISKCOPY COM     1419   0-01-80  12:56a                                         |
+RECOVER  COM     2277   0-01-80  12:56a                                         |
+PRINT    COM     3808   0-01-80  12:56a                                         |
+FC       EXE     2553   0-01-80  12:56a                                         |
+EXE2BIN  EXE     1649   0-01-80  12:56a                                         |
+SYS      COM      850   0-01-80  12:56a                                         |
+       15 File(s)    269312 bytes free                                          |
+                                                                                |
+A>ver                                                                           |
+                                                                                |
+MS-DOS Version  2.00                                                            |
+                                                                                |
+A>                                                                              |
+=== after CLS (cursor row=1 col=2) ===
+                                                                                |
+A>                                                                              |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+                                                                                |
+=== after DIR B: (cursor row=24 col=2) ===
+ Directory of  B:\                                                              |
+                                                                                |
+README   TXT      820   0-01-80  12:56a                                         |
+BIOS     ASM    41898   0-01-80  12:56a                                         |
+BOOT     ASM     9200   0-01-80  12:56a                                         |
+SKELIO   ASM    45056   0-01-80  12:56a                                         |
+SYSINIT  ASM    37644   0-01-80  12:56a                                         |
+SYSIMES  ASM      512   0-01-80  12:56a                                         |
+COMMAND  ASM    23936   0-01-80  12:56a                                         |
+TDATA    ASM     9088   0-01-80  12:56a                                         |
+COMEQU   ASM      900   0-01-80  12:56a                                         |
+MSHEAD   ASM     9216   0-01-80  12:56a                                         |
+MSINIT   ASM    13568   0-01-80  12:56a                                         |
+MSDOS    ASM      176   0-01-80  12:56a                                         |
+MSDATA   ASM    11520   0-01-80  12:56a                                         |
+MSCODE   ASM    22208   0-01-80  12:56a                                         |
+DOSSEG   ASM      357   0-01-80  12:56a                                         |
+DOSMAC   ASM     6656   0-01-80  12:56a                                         |
+DOSSYM   ASM    42112   0-01-80  12:56a                                         |
+DEVSYM   ASM     2688   0-01-80  12:56a                                         |
+DISK     ASM    38016   0-01-80  12:56a                                         |
+FAT      ASM    10112   0-01-80  12:56a                                         |
+       20 File(s)      7168 bytes free                                          |
+                                                                                |
+A>                                                                              |
+=== after CHKDSK (cursor row=24 col=2) ===
+MSHEAD   ASM     9216   0-01-80  12:56a                                         |
+MSINIT   ASM    13568   0-01-80  12:56a                                         |
+MSDOS    ASM      176   0-01-80  12:56a                                         |
+MSDATA   ASM    11520   0-01-80  12:56a                                         |
+MSCODE   ASM    22208   0-01-80  12:56a                                         |
+DOSSEG   ASM      357   0-01-80  12:56a                                         |
+DOSMAC   ASM     6656   0-01-80  12:56a                                         |
+DOSSYM   ASM    42112   0-01-80  12:56a                                         |
+DEVSYM   ASM     2688   0-01-80  12:56a                                         |
+DISK     ASM    38016   0-01-80  12:56a                                         |
+FAT      ASM    10112   0-01-80  12:56a                                         |
+       20 File(s)      7168 bytes free                                          |
+                                                                                |
+A>chkdsk                                                                        |
+                                                                                |
+   362496 bytes total disk space                                                |
+    21504 bytes in 2 hidden files                                               |
+    71680 bytes in 15 user files                                                |
+   269312 bytes available on disk                                               |
+                                                                                |
+   655360 bytes total memory                                                    |
+   458112 bytes free                                                            |
+                                                                                |
+                                                                                |
+A>                                                                              |
+=== after EDLIN start (cursor row=24 col=1) ===
+MSDOS    ASM      176   0-01-80  12:56a                                         |
+MSDATA   ASM    11520   0-01-80  12:56a                                         |
+MSCODE   ASM    22208   0-01-80  12:56a                                         |
+DOSSEG   ASM      357   0-01-80  12:56a                                         |
+DOSMAC   ASM     6656   0-01-80  12:56a                                         |
+DOSSYM   ASM    42112   0-01-80  12:56a                                         |
+DEVSYM   ASM     2688   0-01-80  12:56a                                         |
+DISK     ASM    38016   0-01-80  12:56a                                         |
+FAT      ASM    10112   0-01-80  12:56a                                         |
+       20 File(s)      7168 bytes free                                          |
+                                                                                |
+A>chkdsk                                                                        |
+                                                                                |
+   362496 bytes total disk space                                                |
+    21504 bytes in 2 hidden files                                               |
+    71680 bytes in 15 user files                                                |
+   269312 bytes available on disk                                               |
+                                                                                |
+   655360 bytes total memory                                                    |
+   458112 bytes free                                                            |
+                                                                                |
+                                                                                |
+A>edlin hello.txt                                                               |
+New file                                                                        |
+*                                                                               |
+=== after EDLIN i (cursor row=24 col=8) ===
+MSDATA   ASM    11520   0-01-80  12:56a                                         |
+MSCODE   ASM    22208   0-01-80  12:56a                                         |
+DOSSEG   ASM      357   0-01-80  12:56a                                         |
+DOSMAC   ASM     6656   0-01-80  12:56a                                         |
+DOSSYM   ASM    42112   0-01-80  12:56a                                         |
+DEVSYM   ASM     2688   0-01-80  12:56a                                         |
+DISK     ASM    38016   0-01-80  12:56a                                         |
+FAT      ASM    10112   0-01-80  12:56a                                         |
+       20 File(s)      7168 bytes free                                          |
+                                                                                |
+A>chkdsk                                                                        |
+                                                                                |
+   362496 bytes total disk space                                                |
+    21504 bytes in 2 hidden files                                               |
+    71680 bytes in 15 user files                                                |
+   269312 bytes available on disk                                               |
+                                                                                |
+   655360 bytes total memory                                                    |
+   458112 bytes free                                                            |
+                                                                                |
+                                                                                |
+A>edlin hello.txt                                                               |
+New file                                                                        |
+*i                                                                              |
+     1:*                                                                        |
+=== after EDLIN text (cursor row=24 col=8) ===
+MSCODE   ASM    22208   0-01-80  12:56a                                         |
+DOSSEG   ASM      357   0-01-80  12:56a                                         |
+DOSMAC   ASM     6656   0-01-80  12:56a                                         |
+DOSSYM   ASM    42112   0-01-80  12:56a                                         |
+DEVSYM   ASM     2688   0-01-80  12:56a                                         |
+DISK     ASM    38016   0-01-80  12:56a                                         |
+FAT      ASM    10112   0-01-80  12:56a                                         |
+       20 File(s)      7168 bytes free                                          |
+                                                                                |
+A>chkdsk                                                                        |
+                                                                                |
+   362496 bytes total disk space                                                |
+    21504 bytes in 2 hidden files                                               |
+    71680 bytes in 15 user files                                                |
+   269312 bytes available on disk                                               |
+                                                                                |
+   655360 bytes total memory                                                    |
+   458112 bytes free                                                            |
+                                                                                |
+                                                                                |
+A>edlin hello.txt                                                               |
+New file                                                                        |
+*i                                                                              |
+     1:*hello ms-dos in a pdf                                                   |
+     2:*                                                                        |
+=== after EDLIN ctrl-c (cursor row=24 col=1) ===
+DOSMAC   ASM     6656   0-01-80  12:56a                                         |
+DOSSYM   ASM    42112   0-01-80  12:56a                                         |
+DEVSYM   ASM     2688   0-01-80  12:56a                                         |
+DISK     ASM    38016   0-01-80  12:56a                                         |
+FAT      ASM    10112   0-01-80  12:56a                                         |
+       20 File(s)      7168 bytes free                                          |
+                                                                                |
+A>chkdsk                                                                        |
+                                                                                |
+   362496 bytes total disk space                                                |
+    21504 bytes in 2 hidden files                                               |
+    71680 bytes in 15 user files                                                |
+   269312 bytes available on disk                                               |
+                                                                                |
+   655360 bytes total memory                                                    |
+   458112 bytes free                                                            |
+                                                                                |
+                                                                                |
+A>edlin hello.txt                                                               |
+New file                                                                        |
+*i                                                                              |
+     1:*hello ms-dos in a pdf                                                   |
+     2:*^C                                                                      |
+                                                                                |
+*                                                                               |
+=== after EDLIN save (cursor row=24 col=2) ===
+DEVSYM   ASM     2688   0-01-80  12:56a                                         |
+DISK     ASM    38016   0-01-80  12:56a                                         |
+FAT      ASM    10112   0-01-80  12:56a                                         |
+       20 File(s)      7168 bytes free                                          |
+                                                                                |
+A>chkdsk                                                                        |
+                                                                                |
+   362496 bytes total disk space                                                |
+    21504 bytes in 2 hidden files                                               |
+    71680 bytes in 15 user files                                                |
+   269312 bytes available on disk                                               |
+                                                                                |
+   655360 bytes total memory                                                    |
+   458112 bytes free                                                            |
+                                                                                |
+                                                                                |
+A>edlin hello.txt                                                               |
+New file                                                                        |
+*i                                                                              |
+     1:*hello ms-dos in a pdf                                                   |
+     2:*^C                                                                      |
+                                                                                |
+*e                                                                              |
+                                                                                |
+A>                                                                              |
+=== after TYPE hello.txt (cursor row=24 col=2) ===
+       20 File(s)      7168 bytes free                                          |
+                                                                                |
+A>chkdsk                                                                        |
+                                                                                |
+   362496 bytes total disk space                                                |
+    21504 bytes in 2 hidden files                                               |
+    71680 bytes in 15 user files                                                |
+   269312 bytes available on disk                                               |
+                                                                                |
+   655360 bytes total memory                                                    |
+   458112 bytes free                                                            |
+                                                                                |
+                                                                                |
+A>edlin hello.txt                                                               |
+New file                                                                        |
+*i                                                                              |
+     1:*hello ms-dos in a pdf                                                   |
+     2:*^C                                                                      |
+                                                                                |
+*e                                                                              |
+                                                                                |
+A>type hello.txt                                                                |
+hello ms-dos in a pdf                                                           |
+                                                                                |
+A>                                                                              |
+=== after COPY to B: (cursor row=24 col=2) ===
+                                                                                |
+   362496 bytes total disk space                                                |
+    21504 bytes in 2 hidden files                                               |
+    71680 bytes in 15 user files                                                |
+   269312 bytes available on disk                                               |
+                                                                                |
+   655360 bytes total memory                                                    |
+   458112 bytes free                                                            |
+                                                                                |
+                                                                                |
+A>edlin hello.txt                                                               |
+New file                                                                        |
+*i                                                                              |
+     1:*hello ms-dos in a pdf                                                   |
+     2:*^C                                                                      |
+                                                                                |
+*e                                                                              |
+                                                                                |
+A>type hello.txt                                                                |
+hello ms-dos in a pdf                                                           |
+                                                                                |
+A>copy hello.txt b:                                                             |
+        1 File(s) copied                                                        |
+                                                                                |
+A>                                                                              |

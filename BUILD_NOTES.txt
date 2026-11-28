@@ -1,0 +1,37 @@
+msdospdf - build notes
+======================
+
+Quick start (Linux, internet required once):
+
+    cd msdospdf/pdfpc
+    ./build_pdf.sh          # full pipeline -> ../build/out/msdos.pdf
+
+The script automatically:
+  1. sparse-clones github.com/microsoft/MS-DOS (v2.0 folder, MIT)
+     to  ../msdos-src  (sibling of msdospdf/)
+  2. builds JWasm from github.com/Baron-von-Riedesel/JWasm
+     into ../tools/jwasm-src/build/GccUnixR/jwasm
+  3. assembles BIOS.ASM/BOOT.ASM, links IO.SYS
+     (BIOS.OBJ + the prebuilt SYSINIT.OBJ + SYSIMES.OBJ in ms-src/)
+  4. builds diskA.img (system + utilities) and diskB.img (sources)
+  5. clones/activates emsdk 1.39.20-fastcomp into ../emsdk and
+     compiles i8086/i8086.c to asm.js (SINGLE_FILE, WASM=0)
+  6. embeds both floppies (zlib+base64 via pako) and generates
+     msdos.pdf with pdfpc/gen_pdf.py (needs python3-pdfrw)
+
+Prebuilt artifacts are included in build/ so you can test without
+rebuilding anything:
+
+  # native headless test (boots the real MS-DOS, scripted session)
+  gcc -O2 -o /tmp/i8086_test i8086/i8086_test.c i8086/i8086.c
+  cd build && /tmp/i8086_test -s        # DIR, VER, CLS, DIR B:, CHKDSK,
+                                        # EDLIN, TYPE, COPY A:->B:
+
+  # the PDF itself
+  xdg-open build/msdos.pdf              # open in Chrome/Chromium/Edge
+
+Debug facilities in i8086.c (env vars, native build only):
+  DIVDBG=1       log divide faults with a backtrace ring buffer
+  TRACE21=file   log all INT 21h calls with registers
+  TRACE_SEG/LO/HI/WATCH_*  single-step trace with memory watchpoints
+  (compile with -DTRACE21 / -DSTRDBG for the corresponding features)

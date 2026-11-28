@@ -1,0 +1,77 @@
+# Browser test record — msdos.pdf in headless Chromium
+
+Date: 2026-11-27
+Tool: agent-browser (headless Chromium), screenshot + VLM verification
+PDF: build/out/msdos.pdf (487,974 bytes), served over http://localhost:8765/
+
+## Procedure
+
+1. `agent-browser open http://localhost:8765/msdos.pdf` — Chrome's
+   built-in PDF viewer (PDFium with PDF JavaScript) loads the file.
+2. Wait ~8 s for the page-open action to boot MS-DOS.
+3. Screenshot `browser_boot.png`.
+4. Set viewport 1400x1000, zoom 100%, close sidebar; calibrate the
+   page position from the screenshot (page origin (226,59) px,
+   1 pt = 1.333 px).
+5. Click the on-page keyboard buttons with the mouse, computing the
+   coordinates from the PDF annotation rects:
+   `d` (657,811), `i` (831,784), `r` (687,784), `Enter` (992,811).
+6. Wait 4 s, screenshot `browser_dir.png`, verify the screen contents
+   with a vision model.
+
+## Result 1 — boot (browser_boot.png / pdf_boot.png)
+
+Visible on the screen fields:
+
+    MS-DOS version 2.00
+    Copyright 1981,82,83 Microsoft Corp.
+
+    Command v. 2.02
+
+    A>ECHO OFF
+    MS-DOS Version  2.00
+    MS-DOS 2.00 running inside a PDF file
+    Type DIR to list drive A:, or DIR B: for the source
+    code of the system you are running.
+
+    A>_
+
+Speed indicator: "Speed: 20794 kIPS (22M instrs)".
+Console log shows the loader messages ("loading floppies A: and B:
+...", "booting - please wait a few seconds...").
+
+VERDICT: PASS — MS-DOS 2.00 booted to the A> prompt inside the PDF.
+
+## Result 2 — interactive command (browser_dir.png)
+
+After clicking D, I, R, Enter on the on-page keyboard:
+
+    A>dir
+     Volume in drive A has no label
+     Directory of  A:\
+
+    COMMAND  COM    15480   0-01-80  12:56a
+    CONFIG   SYS       22   0-01-80  12:56a
+    AUTOEXEC BAT      159   0-01-80  12:56a
+    EDLIN    COM     4389   0-01-80  12:56a
+    DEBUG    COM    11764   0-01-80  12:56a
+    MORE     COM     4364   0-01-80  12:56a
+    SORT     EXE     1216   0-01-80  12:56a
+    FIND     EXE     5796   0-01-80  12:56a
+    CHKDSK   COM     6330   0-01-80  12:56a
+    DISKCOPY COM     1419   0-01-80  12:56a
+    RECOVER  COM     2277   0-01-80  12:56a
+    PRINT    COM     3808   0-01-80  12:56a
+    ...
+           15 File(s)    269312 bytes free
+
+(The lower rows are partially overlapped by the console-log area in
+the screenshot; the "15 File(s) 269312 bytes free" total line is
+visible.) The console log records the button events:
+"down: d / up: d / down: i / ... / down: Enter / up: Enter".
+
+Speed at that moment: ~420,000 kIPS reported cumulatively for the
+DIR burst.
+
+VERDICT: PASS — the on-page keyboard drives MS-DOS; DIR lists the
+floppy contents in the real Chromium PDF viewer.
